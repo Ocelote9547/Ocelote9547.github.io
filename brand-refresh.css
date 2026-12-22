@@ -86,3 +86,55 @@ body{
   html{scroll-behavior:auto}
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
 }
+
+
+/* Portada v2 — jerarquía, estado de proyectos y lectura */
+.hero{min-height:620px;padding-top:48px;padding-bottom:100px}
+.hero h1{max-width:720px;font-size:clamp(48px,6.2vw,78px);line-height:1.02}
+.hero-lead{max-width:540px;font-size:16px}
+.hero-meta{margin-top:48px}
+.hero-art{min-height:470px}
+.studio-snapshot{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;
+  margin-top:-38px;margin-bottom:100px;position:relative;z-index:1;
+}
+.snapshot-item{
+  display:flex;align-items:center;gap:13px;min-width:0;padding:17px 19px;
+  border:1px solid rgba(125,165,220,.17);border-radius:14px;
+  background:linear-gradient(145deg,rgba(15,25,40,.96),rgba(8,14,24,.98));
+}
+.snapshot-item b{display:block;font:600 13px var(--display);color:#f7f9fc}
+.snapshot-item small{display:block;margin-top:3px;font-size:10px;color:#a5b1c2}
+.snapshot-indicator{width:8px;height:8px;flex:0 0 8px;border-radius:50%}
+.snapshot-indicator.is-live{background:#55d69a;box-shadow:0 0 13px #35c98a77}
+.snapshot-indicator.is-review{background:#ffb45c;box-shadow:0 0 13px #ffb45c66}
+.snapshot-indicator.is-progress{background:#398fff;box-shadow:0 0 13px #398fff88}
+.projects.section{padding-top:10px}
+.section-heading{align-items:end}
+.section-heading>p{max-width:430px}
+.project-topline{gap:10px;flex-wrap:wrap}
+.project-type{line-height:1.5}
+.status{white-space:normal;text-align:right}
+.news-card{min-width:0}
+.news-card p{line-height:1.8}
+.contact-socials{gap:12px}
+@media(max-width:800px){
+ .hero{min-height:0;padding-top:65px;padding-bottom:75px}
+ .hero-art{min-height:350px}
+ .studio-snapshot{margin-top:-18px;margin-bottom:72px;gap:9px}
+ .snapshot-item{padding:14px 12px}
+ .snapshot-item small{font-size:9px}
+}
+@media(max-width:560px){
+ .hero h1{font-size:clamp(43px,12vw,60px);letter-spacing:-.06em}
+ .hero-lead{font-size:14px}
+ .hero-actions{align-items:flex-start;flex-direction:column;gap:17px}
+ .hero-meta{margin-top:35px;font-size:8px;letter-spacing:1.2px}
+ .hero-art{min-height:280px}
+ .studio-snapshot{grid-template-columns:1fr;margin-bottom:60px}
+ .snapshot-item{padding:13px 15px}
+ .section-heading{display:block}
+ .section-heading>p{margin-top:12px}
+ .project-topline{align-items:flex-start}
+ .status{text-align:left}
+}
