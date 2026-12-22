@@ -1,0 +1,19 @@
+/* Fichas de producto — layout editorial y responsive */
+.product-hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(260px,.88fr);align-items:center;gap:clamp(24px,4vw,60px);min-height:0;padding-top:clamp(48px,7vw,88px);padding-bottom:clamp(42px,6vw,76px)}
+.product-hero-copy,.hero-showcase,.download-panel>div{min-width:0}.product-hero-copy{max-width:680px}
+.product-title-row{align-items:center;flex-wrap:wrap}.product-title-row>div{min-width:0;flex:1}.product-title-row h1{overflow-wrap:anywhere}
+.lead{max-width:62ch}.hero-pills{row-gap:8px}.hero-showcase{min-height:320px;max-width:100%;overflow:hidden}.showcase-icon{width:min(220px,70%);height:auto}
+.download-section{padding-top:8px}
+.download-panel{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(240px,.75fr);align-items:center;gap:clamp(22px,4vw,48px)}
+.download-panel h2{max-width:18ch}.download-panel p{max-width:65ch;line-height:1.8}
+.download-actions{display:flex;flex-direction:column;align-items:flex-start;gap:14px;min-width:0}.download-actions>*{max-width:100%;overflow-wrap:anywhere}
+.feature-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));align-items:stretch}
+.feature-grid article{min-width:0;height:100%}.feature-grid h3,.feature-grid p{overflow-wrap:anywhere}
+.screenshot-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));align-items:start}
+.screenshot-card{min-width:0}.screenshot-card img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}
+.spec-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.spec-grid div{min-width:0}.spec-grid div:nth-child(3n){border-right:1px solid var(--line)}.spec-grid div:nth-last-child(-n+3){border-bottom:1px solid var(--line)}.spec-grid div:last-child{border-bottom:0}
+.faq-list,.faq-group,.faq-list details{min-width:0}.faq-list summary,.faq-list p{overflow-wrap:anywhere}
+.product-section,.screens-section,.download-section{min-width:0}
+@media(max-width:760px){.product-hero{grid-template-columns:minmax(0,1fr);gap:8px;padding-top:42px;padding-bottom:36px}.hero-showcase{grid-row:2;min-height:210px;height:210px}.showcase-icon{width:145px}.download-panel{grid-template-columns:minmax(0,1fr);gap:22px;padding:clamp(22px,5vw,32px)}.download-actions{width:100%}.download-actions .download-button{width:100%;justify-content:space-between}.feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.screenshot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.product-title-row{flex-wrap:nowrap}.product-title-row h1{font-size:clamp(32px,9vw,44px)}.hero-pills span{max-width:100%;overflow-wrap:anywhere}.feature-grid{grid-template-columns:minmax(0,1fr)}.screenshot-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.download-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.spec-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
