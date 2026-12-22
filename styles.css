@@ -469,3 +469,14 @@ a.project-card .project-visual{flex-shrink:0}
  .news-card{padding:20px;min-height:0}
  .news-card h3{font-size:19px}
 }
+
+
+/* Enlaces sociales oficiales */
+.contact-socials{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.contact-socials .button{display:inline-flex;align-items:center;gap:10px}
+.button-youtube{border:1px solid rgba(255,105,105,.48);background:rgba(210,45,55,.12);color:#fff;border-radius:999px;padding:13px 20px;font-size:12px;font-weight:700;transition:background .2s,border-color .2s,transform .2s}
+.button-youtube:hover{background:rgba(210,45,55,.22);border-color:rgba(255,125,125,.78);transform:translateY(-2px)}
+.footer-socials{display:flex;align-items:center;gap:16px;font-size:11px;color:#b8c6d8}
+.footer-socials a{transition:color .2s}
+.footer-socials a:hover{color:#fff}
+@media(max-width:700px){.contact-socials{flex-direction:column;align-items:flex-start}.footer-inner{flex-wrap:wrap;gap:14px}.footer-socials{order:3;width:100%}}
