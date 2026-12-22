@@ -17,3 +17,27 @@
 .product-section,.screens-section,.download-section{min-width:0}
 @media(max-width:760px){.product-hero{grid-template-columns:minmax(0,1fr);gap:8px;padding-top:42px;padding-bottom:36px}.hero-showcase{grid-row:2;min-height:210px;height:210px}.showcase-icon{width:145px}.download-panel{grid-template-columns:minmax(0,1fr);gap:22px;padding:clamp(22px,5vw,32px)}.download-actions{width:100%}.download-actions .download-button{width:100%;justify-content:space-between}.feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.screenshot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.product-title-row{flex-wrap:nowrap}.product-title-row h1{font-size:clamp(32px,9vw,44px)}.hero-pills span{max-width:100%;overflow-wrap:anywhere}.feature-grid{grid-template-columns:minmax(0,1fr)}.screenshot-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.download-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.spec-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+
+/* Shared N3MESIS STUDIO product-page finish */
+.product-header{position:relative;z-index:5;min-height:78px;border-bottom-color:rgba(150,175,200,.16)}
+.back-brand{gap:12px;letter-spacing:1.8px}
+.back-brand img{width:39px;height:39px;object-fit:contain;border-radius:0;background:transparent;box-shadow:none}
+.back-link{padding:9px 13px;border:1px solid var(--line);border-radius:999px;transition:border-color .2s,color .2s,background .2s}
+.back-link:hover{border-color:color-mix(in srgb,var(--accent) 45%,transparent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.product-hero{position:relative;isolation:isolate}
+.product-hero-copy{position:relative;z-index:2}
+.product-title-row{gap:18px}
+.app-icon{flex:0 0 auto}
+.hero-showcase{overflow:hidden;border:1px solid var(--line);border-radius:24px;background:radial-gradient(ellipse at 50% 45%,color-mix(in srgb,var(--accent) 12%,transparent),transparent 66%),linear-gradient(145deg,#ffffff08,#ffffff02)}
+.showcase-icon{z-index:1}
+.feature-grid article{transition:transform .2s ease,border-color .2s ease}
+.feature-grid article:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 38%,transparent)}
+.screenshot-card{overflow:hidden}
+.screenshot-card img{display:block;width:100%;height:auto;object-fit:contain}
+.download-panel{box-shadow:0 24px 70px rgba(0,0,0,.16)}
+.product-footer{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+@media(max-width:800px){.product-hero{grid-template-columns:1fr;gap:24px;padding-top:45px;padding-bottom:45px}.hero-showcase{min-height:250px}.showcase-icon{width:min(175px,48%)}.download-panel{align-items:flex-start;flex-direction:column;padding:27px}}
+@media(max-width:600px){.product-header{width:calc(100% - 30px);height:auto;min-height:68px}.back-brand img{width:34px;height:34px}.back-link{font-size:10px;padding:8px 10px}.product-section{padding-top:55px;padding-bottom:60px}.screens-section{padding:55px 0}.download-panel{padding:22px}.product-footer{align-items:flex-start;flex-direction:column}}
+
