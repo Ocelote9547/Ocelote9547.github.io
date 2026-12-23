@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="../product.css">
 <link rel="stylesheet" href="../premium.css">
 <link rel="stylesheet" href="../product-polish.css">
+<link rel="stylesheet" href="../redesign.css">
   <style>
     .app-connect{--accent:#67caff;--accent2:#b8eaff;--glow:#087eb8}
     .connect-symbol{width:92px;height:92px;display:grid;place-items:center;border-radius:23px;border:1px solid #67caff66;background:linear-gradient(145deg,#174d70,#102239);color:#b8edff;font-size:45px;box-shadow:0 15px 40px #0007,0 0 40px #20a9e933}
@@ -36,12 +37,14 @@
     @media(max-width:760px){.connect-showcase{min-height:240px}.roadmap-list{grid-template-columns:1fr 1fr}}
     @media(max-width:480px){.connect-symbol{width:70px;height:70px;font-size:35px}.connect-showcase{gap:15px}.device-phone{width:59px;height:118px}.device-monitor{width:112px;height:82px}.device-monitor:after{left:33px;width:42px}.roadmap-list{grid-template-columns:1fr}}
   </style>
+<script defer src="../redesign.js"></script>
 </head>
 <body class="app-connect">
   <header class="product-header">
     <a class="back-brand" href="../"><img src="../assets/svg/n3mesis-icono.svg" alt="N3mesis Studio"><span>N3MESIS <small>STUDIO</small></span></a>
     <a class="back-link" href="../">← Volver al estudio</a>
-  </header>
+  <button class="language-toggle" type="button" data-language-toggle aria-label="Switch language">EN</button>
+</header>
   <main>
     <section class="product-hero wrap">
       <div class="product-hero-copy">
