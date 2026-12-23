@@ -215,3 +215,10 @@ body{background-color:var(--redesign-bg);background-image:radial-gradient(ellips
 .faq-section>.section-intro{max-width:760px!important;margin-top:24px!important;color:#98a8ba!important;font-size:12px!important;line-height:1.8!important}
 @media(max-width:760px){.faq-list{grid-template-columns:1fr!important}.faq-group{padding:17px!important}.project-visual .visual-sticker{top:14px!important;right:14px!important}.project-visual>.app-logo-plaque,.concept-app-mark{width:112px!important;height:112px!important}}
 @media(prefers-reduced-motion:no-preference){.project-visual:after{animation:visual-sheen 9s ease-in-out infinite alternate}@keyframes visual-sheen{from{opacity:.18;transform:translateX(-3%)}to{opacity:.42;transform:translateX(3%)}}}
+
+/* Apply the same FAQ hierarchy to product pages without a faq-section class */
+.product-section:has(>.faq-list)>h2,.product-section:has(>.faq-list) h2{
+  max-width:760px!important;margin:14px 0 32px!important;font-size:clamp(34px,4.6vw,54px)!important;line-height:1.08!important;letter-spacing:-.055em!important;
+}
+.product-section:has(>.faq-list)>.section-kicker{color:var(--accent,#9ab8d5)!important;font-weight:800!important;letter-spacing:2px!important}
+.product-section:has(>.faq-list){position:relative!important}
