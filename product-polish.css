@@ -1,86 +1,50 @@
-/* Fichas de producto — layout editorial y responsive */
-.product-hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(260px,.88fr);align-items:center;gap:clamp(24px,4vw,60px);min-height:0;padding-top:clamp(48px,7vw,88px);padding-bottom:clamp(42px,6vw,76px)}
-.product-hero-copy,.hero-showcase,.download-panel>div{min-width:0}.product-hero-copy{max-width:680px}
-.product-title-row{align-items:center;flex-wrap:wrap}.product-title-row>div{min-width:0;flex:1}.product-title-row h1{overflow-wrap:anywhere}
-.lead{max-width:62ch}.hero-pills{row-gap:8px}.hero-showcase{min-height:320px;max-width:100%;overflow:hidden}.showcase-icon{width:min(220px,70%);height:auto}
-.download-section{padding-top:8px}
-.download-panel{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(240px,.75fr);align-items:center;gap:clamp(22px,4vw,48px)}
-.download-panel h2{max-width:18ch}.download-panel p{max-width:65ch;line-height:1.8}
-.download-actions{display:flex;flex-direction:column;align-items:flex-start;gap:14px;min-width:0}.download-actions>*{max-width:100%;overflow-wrap:anywhere}
-.feature-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));align-items:stretch}
-.feature-grid article{min-width:0;height:100%}.feature-grid h3,.feature-grid p{overflow-wrap:anywhere}
-.screenshot-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));align-items:start}
-.screenshot-card{min-width:0}.screenshot-card img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}
+/* N3mesis Studio — sistema común de fichas, limpio y responsive */
+.product-header{min-height:72px;border-bottom:1px solid var(--line);background:transparent}
+.back-brand img{border-radius:0;background:transparent;box-shadow:none}
+.product-hero{min-height:0;padding-top:clamp(42px,6vw,76px);padding-bottom:clamp(38px,5vw,64px);gap:clamp(28px,5vw,64px)}
+.product-hero-copy{max-width:660px}
+.product-title-row{align-items:center;gap:18px}
+.product-title-row h1{font-size:clamp(38px,5vw,64px);letter-spacing:-.055em}
+.lead{max-width:62ch;line-height:1.75}
+.hero-pills{gap:8px;row-gap:8px}
+.hero-showcase{min-width:0;min-height:280px;max-width:100%;overflow:hidden}
+.showcase-icon{width:min(190px,65%);height:auto}
+.hero-product-shot{display:block;width:100%;height:auto;max-height:430px;object-fit:contain;position:relative;z-index:1;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 55px rgba(0,0,0,.24)}
+.download-section{padding-top:0}
+.download-panel{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(230px,.75fr);gap:clamp(22px,4vw,44px);align-items:center}
+.download-panel p{max-width:64ch;line-height:1.8}
+.download-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-width:0}
+.download-actions>*{max-width:100%;overflow-wrap:anywhere}
+.product-section,.screens-section{padding-block:clamp(48px,6vw,76px)}
+.product-section h2,.screens-section h2{max-width:24ch;text-wrap:balance}
+.section-intro{max-width:68ch;line-height:1.8}
+.feature-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.feature-grid article{height:100%;min-width:0}
+.feature-grid p{line-height:1.75}
+.screenshot-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:16px}
+.screenshot-card{min-width:0}
+.screenshot-card img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}
 .spec-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
-.spec-grid div{min-width:0}.spec-grid div:nth-child(3n){border-right:1px solid var(--line)}.spec-grid div:nth-last-child(-n+3){border-bottom:1px solid var(--line)}.spec-grid div:last-child{border-bottom:0}
-.faq-list,.faq-group,.faq-list details{min-width:0}.faq-list summary,.faq-list p{overflow-wrap:anywhere}
-.product-section,.screens-section,.download-section{min-width:0}
-@media(max-width:760px){.product-hero{grid-template-columns:minmax(0,1fr);gap:8px;padding-top:42px;padding-bottom:36px}.hero-showcase{grid-row:2;min-height:210px;height:210px}.showcase-icon{width:145px}.download-panel{grid-template-columns:minmax(0,1fr);gap:22px;padding:clamp(22px,5vw,32px)}.download-actions{width:100%}.download-actions .download-button{width:100%;justify-content:space-between}.feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.screenshot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:480px){.product-title-row{flex-wrap:nowrap}.product-title-row h1{font-size:clamp(32px,9vw,44px)}.hero-pills span{max-width:100%;overflow-wrap:anywhere}.feature-grid{grid-template-columns:minmax(0,1fr)}.screenshot-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.download-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.spec-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-
-
-
-/* Shared N3MESIS STUDIO product-page finish */
-.product-header{position:relative;z-index:5;min-height:78px;border-bottom-color:rgba(150,175,200,.16)}
-.back-brand{gap:12px;letter-spacing:1.8px}
-.back-brand img{width:39px;height:39px;object-fit:contain;border-radius:0;background:transparent;box-shadow:none}
-.back-link{padding:9px 13px;border:1px solid var(--line);border-radius:999px;transition:border-color .2s,color .2s,background .2s}
-.back-link:hover{border-color:color-mix(in srgb,var(--accent) 45%,transparent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
-.product-hero{position:relative;isolation:isolate}
-.product-hero-copy{position:relative;z-index:2}
-.product-title-row{gap:18px}
-.app-icon{flex:0 0 auto}
-.hero-showcase{overflow:hidden;border:1px solid var(--line);border-radius:24px;background:radial-gradient(ellipse at 50% 45%,color-mix(in srgb,var(--accent) 12%,transparent),transparent 66%),linear-gradient(145deg,#ffffff08,#ffffff02)}
-.showcase-icon{z-index:1}
-.feature-grid article{transition:transform .2s ease,border-color .2s ease}
-.feature-grid article:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 38%,transparent)}
-.screenshot-card{overflow:hidden}
-.screenshot-card img{display:block;width:100%;height:auto;object-fit:contain}
-.download-panel{box-shadow:0 24px 70px rgba(0,0,0,.16)}
-.product-footer{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
-@media(max-width:800px){.product-hero{grid-template-columns:1fr;gap:24px;padding-top:45px;padding-bottom:45px}.hero-showcase{min-height:250px}.showcase-icon{width:min(175px,48%)}.download-panel{align-items:flex-start;flex-direction:column;padding:27px}}
-@media(max-width:600px){.product-header{width:calc(100% - 30px);height:auto;min-height:68px}.back-brand img{width:34px;height:34px}.back-link{font-size:10px;padding:8px 10px}.product-section{padding-top:55px;padding-bottom:60px}.screens-section{padding:55px 0}.download-panel{padding:22px}.product-footer{align-items:flex-start;flex-direction:column}}
-
-
-
-/* Refinamiento común v2 — todas las fichas del estudio */
-.product-header{position:sticky;top:0;z-index:50;background:rgba(8,12,19,.88);backdrop-filter:blur(18px);padding-inline:clamp(0px,2vw,18px)}
-.product-hero{min-height:clamp(430px,54vw,650px)}
-.product-hero-copy .eyebrow{display:inline-flex;padding:7px 11px;border:1px solid color-mix(in srgb,var(--accent) 32%,transparent);border-radius:999px;background:color-mix(in srgb,var(--accent) 7%,transparent)}
-.product-title-row{margin-block:28px}
-.product-title-row h1{font-size:clamp(48px,7vw,82px);letter-spacing:-.065em}
-.tagline{font-size:clamp(14px,1.7vw,18px);font-weight:600}
-.lead{font-size:clamp(15px,1.5vw,17px)}
-.product-section{padding-top:clamp(64px,8vw,104px);padding-bottom:clamp(64px,8vw,104px)}
-.product-section>h2,.screens-section h2,.download-panel h2{font-size:clamp(30px,4.2vw,48px);line-height:1.12;letter-spacing:-.045em;text-wrap:balance}
-.section-intro{max-width:70ch;font-size:14px;line-height:1.9}
-.feature-grid{gap:14px}
-.feature-grid article{padding:clamp(19px,2.4vw,27px);border:1px solid var(--line);background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 6%,#111a25),#0d141e)}
-.feature-grid article>b{display:inline-flex;min-width:34px;min-height:28px;align-items:center;justify-content:center;padding:4px 8px;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:7px;color:var(--accent2);font-size:10px;letter-spacing:.08em}
-.feature-grid h3{margin-top:17px;font-size:17px}
-.feature-grid p{font-size:12px;line-height:1.85}
-.spec-grid{border-top:1px solid var(--line);border-left:1px solid var(--line);border-radius:14px;overflow:hidden}
-.spec-grid>div{padding:18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.018)}
-.spec-grid>div span{display:block;color:var(--muted);font-size:10px;margin-bottom:7px}
-.spec-grid>div b{font-size:13px}
-.faq-section .faq-group{padding:20px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.018)}
-.faq-section .faq-group h3{color:var(--accent2);font-size:13px;letter-spacing:.04em}
-.faq-list details{border-top:1px solid var(--line);padding:14px 0}
-.faq-list summary{font-size:13px;font-weight:650;cursor:pointer}
-.faq-list details p{color:var(--muted);font-size:12px;line-height:1.8}
-.feedback-panel{padding:clamp(22px,4vw,38px);border-radius:20px}
-.product-footer{padding-top:25px;padding-bottom:25px}
+.spec-grid>div{min-width:0}
+.faq-list,.faq-group,.faq-list details{min-width:0}
+.faq-list summary,.faq-list p{overflow-wrap:anywhere}
 @media(max-width:760px){
- .product-header{position:relative;padding-inline:0}
- .product-hero{min-height:0}
- .product-section{padding-top:58px;padding-bottom:58px}
+ .product-header{min-height:64px}
+ .product-hero{grid-template-columns:minmax(0,1fr);gap:20px;padding-top:36px;padding-bottom:32px}
+ .hero-showcase{grid-row:auto;min-height:0;height:auto;padding:8px 0}
+ .hero-product-shot{max-height:420px;width:min(100%,520px);margin-inline:auto}
+ .download-panel{grid-template-columns:minmax(0,1fr);gap:20px;padding:clamp(20px,5vw,30px)}
+ .download-actions{width:100%}
+ .download-actions .download-button{width:100%;justify-content:space-between}
  .feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
- .spec-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .screenshot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-@media(max-width:460px){
- .feature-grid,.spec-grid{grid-template-columns:minmax(0,1fr)}
- .product-title-row{gap:14px}
- .product-title-row h1{font-size:44px}
- .app-icon,.circle-symbol{width:72px;height:72px}
- .back-link{white-space:nowrap}
+@media(max-width:480px){
+ .product-title-row{flex-wrap:nowrap;gap:12px}
+ .product-title-row h1{font-size:clamp(32px,9vw,42px)}
+ .hero-pills span{max-width:100%;overflow-wrap:anywhere}
+ .feature-grid{grid-template-columns:minmax(0,1fr)}
+ .screenshot-grid{gap:10px}
+ .download-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .spec-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
