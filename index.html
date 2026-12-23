@@ -32,24 +32,23 @@
     <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <nav class="nav" id="main-nav">
       <a href="projects/" data-en="Projects">Proyectos</a>
-      <a href="#proyectos" data-en="Apps">Aplicaciones</a>
       <a href="#estudio" data-en="Studio">El estudio</a>
       <a href="#contacto" class="nav-cta" data-en="Contact <span>↗</span>">Contacto <span>↗</span></a>
-      <button class="language-toggle" type="button" aria-label="Switch language" data-language-toggle>EN</button>
+      <button class="language-toggle" type="button" aria-label="Idioma actual: español" data-language-toggle>ES</button>
     </nav>
   </header>
 
   <main>
     <section class="hero section-wrap" id="inicio">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span> ESTUDIO INDEPENDIENTE DE DESARROLLO</div>
+        <div class="eyebrow"><span class="pulse"></span> <span data-en="INDEPENDENT DEVELOPMENT STUDIO">ESTUDIO INDEPENDIENTE DE DESARROLLO</span></div>
         <h1 data-en="Software built with <span class=&quot;gradient-text&quot;>intention.</span>">Software creado con <span class="gradient-text">intención.</span></h1>
         <p class="hero-lead"><span data-en="We design and build independent apps that solve real needs. Distinct products, thoughtful experiences and continuous improvement.">Diseñamos y desarrollamos aplicaciones independientes para resolver necesidades reales. Productos con identidad propia, una experiencia cuidada y mejoras constantes.</span></p>
         <div class="hero-actions">
           <a class="button button-primary" href="#proyectos"><span data-en="Explore apps <span>↘</span>">Descubrir aplicaciones <span>↘</span></span></a>
           <a class="text-link" href="#estudio"><span data-en="Meet N3mesis <span>→</span>">Conoce N3mesis <span>→</span></span></a>
         </div>
-        <div class="hero-meta"><span class="meta-line"></span><span>IDEAS CLARAS · CÓDIGO CUIDADO · PRODUCTOS ÚTILES</span></div>
+        <div class="hero-meta"><span class="meta-line"></span><span data-en="CLEAR IDEAS · THOUGHTFUL CODE · USEFUL PRODUCTS">IDEAS CLARAS · CÓDIGO CUIDADO · PRODUCTOS ÚTILES</span></div>
       </div>
       <div class="hero-art" aria-label="Identidad visual de N3mesis Studio">
         <div class="hero-grid"></div>
@@ -59,18 +58,18 @@
         <div class="floating-chip chip-top"><i></i> IDEA → PRODUCTO</div>
         <div class="floating-chip chip-bottom">MADE WITH PURPOSE <b>✦</b></div>
       </div>
-      <a class="scroll-cue" href="#proyectos"><span></span> DESCUBRE LOS PROYECTOS</a>
+      <a class="scroll-cue" href="#proyectos"><span></span> <span data-en="EXPLORE THE PROJECTS">DESCUBRE LOS PROYECTOS</span></a>
     </section>
 
 <section class="projects section-wrap section" id="proyectos">
       <div class="section-heading">
-        <div><div class="eyebrow">PROYECTOS</div><h2>Aplicaciones con <span class="gradient-text">identidad propia.</span></h2></div>
-        <p>Cada proyecto tiene su propósito, su estilo y una experiencia diseñada para lo que necesita resolver.</p>
+        <div><div class="eyebrow" data-en="PROJECTS">PROYECTOS</div><h2 data-en="Apps with <span class=&quot;gradient-text&quot;>their own identity.</span>">Aplicaciones con <span class="gradient-text">identidad propia.</span></h2></div>
+        <p data-en="Every project has its own purpose, style and experience, designed around the problem it aims to solve.">Cada proyecto tiene su propósito, su estilo y una experiencia diseñada para lo que necesita resolver.</p>
       </div>
 
       <div class="project-grid">
         <a class="project-card project-nexo" href="nexo/" aria-label="Abrir ficha de Nexo">
-          <div class="project-visual visual-nexo"><div class="project-concept-symbol" aria-hidden="true">N</div>
+          <div class="project-visual visual-nexo">
             <div class="nexo-glow"></div><div class="app-logo-plaque nexo-logo-plaque"><img class="project-logo" src="assets/icon_nexo.png" alt="Logotipo de Nexo"></div>
             <span class="visual-label">TU AGENDA, BAJO TU CONTROL</span>
             <span class="nexo-orbit"></span><span class="visual-sticker nexo-sticker">STAY ORGANIZED</span>
@@ -85,7 +84,7 @@
         <span class="card-explore">Explorar proyecto <span aria-hidden="true">↗</span></span></a>
 
         <a class="project-card project-party" href="party/" aria-label="Abrir ficha de party">
-          <div class="project-visual visual-party"><img class="project-preview" src="assets/screenshots/party/party-home.png" alt="Pantalla de inicio de Party" loading="lazy">
+          <div class="project-visual visual-party">
             <div class="party-halo"></div><div class="app-logo-plaque party-logo-plaque"><img class="project-logo" src="assets/icon_party.png" alt="Logotipo de Party"></div>
             <span class="visual-label">JUEGOS · PLANES · MOMENTOS</span>
             <span class="visual-sticker">LET'S PLAY</span>
@@ -100,8 +99,8 @@
         <span class="card-explore">Explorar proyecto <span aria-hidden="true">↗</span></span></a>
 
         <a class="project-card project-utils" href="utils/" aria-label="Abrir ficha de utils">
-          <div class="project-visual visual-utils" role="img" aria-label="Ilustración gris neutra para Utils">
-            <div class="utils-window"><div class="window-dots"><i></i><i></i><i></i></div><div class="utils-lines"><b></b><b></b><b></b></div><div class="utils-tile">✣</div></div>
+          <div class="project-visual visual-utils" role="img" aria-label="Identidad conceptual de Utils">
+            <div class="concept-app-mark utils-app-mark">✣</div>
             <span class="visual-label">UN ESPACIO PARA NUEVAS IDEAS</span><span class="visual-sticker utils-sticker">TOOLS IN PROGRESS</span>
           </div>
           <div class="project-info">
@@ -114,7 +113,7 @@
         <span class="card-explore">Explorar proyecto <span aria-hidden="true">↗</span></span></a>
 
         <a class="project-card project-launcher" href="launcher/" aria-label="Abrir ficha de launcher">
-          <div class="project-visual visual-launcher"><img class="project-preview" src="assets/screenshots/launcher/launcher-home.png" alt="Interfaz principal de N3mesis Launcher" loading="lazy">
+          <div class="project-visual visual-launcher">
             <div class="launcher-circuit launcher-circuit-one"></div><div class="launcher-circuit launcher-circuit-two"></div><div class="launcher-crosshair" aria-hidden="true"></div>
             <div class="app-logo-plaque launcher-logo-plaque"><img class="project-logo" src="assets/icon_launcher.png" alt="Logotipo de N3mesis Launcher"></div>
             <span class="visual-label">MINECRAFT JAVA · WINDOWS</span><span class="visual-sticker launcher-sticker">READY TO LAUNCH</span>
@@ -131,8 +130,7 @@
 
         <a class="project-card project-circle" href="circle/" aria-label="Abrir ficha de N3mesis Circle">
           <div class="project-visual visual-circle" role="img" aria-label="Concepto visual de comunidades conectadas en N3mesis Circle">
-            <div class="circle-rings circle-rings-one"></div><div class="circle-rings circle-rings-two"></div>
-            <div class="circle-nodes"><i class="circle-node node-a">✦</i><i class="circle-node node-b">●</i><i class="circle-node node-c">◆</i><i class="circle-node node-d">✧</i><span class="circle-core">C</span></div>
+            <div class="concept-app-mark circle-app-mark">C</div>
             <span class="visual-label">COMUNIDADES · PERSONAS · IDEAS</span><span class="visual-sticker circle-sticker">FIND YOUR PEOPLE</span>
           </div>
           <div class="project-info">
@@ -145,8 +143,7 @@
 
         <a class="project-card project-connect" href="connect/" aria-label="Abrir ficha de N3mesis Connect">
           <div class="project-visual visual-connect" role="img" aria-label="Concepto visual de N3mesis Connect, móvil y ordenador conectados">
-            <div class="connect-signal connect-signal-one"></div><div class="connect-signal connect-signal-two"></div>
-            <div class="connect-devices"><span class="connect-phone"></span><span class="connect-link">↔</span><span class="connect-pc"><i></i><i></i><i></i></span></div>
+            <div class="concept-app-mark connect-app-mark">↔</div>
             <span class="visual-label">ANDROID · WINDOWS · CONECTIVIDAD</span><span class="visual-sticker connect-sticker">LINK YOUR DEVICES</span>
           </div>
           <div class="project-info">
@@ -158,29 +155,29 @@
         </a>
       </div>
       <p class="section-footnote">Cada tarjeta abre la ficha completa de su proyecto. Los estados indican si está disponible, en desarrollo o todavía en fase conceptual.</p>
-      <div class="projects-more"><a class="button button-primary" href="projects/">Ver los seis proyectos <span>↗</span></a></div>
+      <div class="projects-more"><a class="button button-primary" href="projects/" data-en="Explore the full portfolio <span>↗</span>">Explorar el portfolio completo <span>↗</span></a></div>
     </section>
 
 <section class="about section" id="estudio"><div class="section-wrap about-layout">
       <div class="about-mark"><img class="about-logo" src="assets/svg/n3mesis-studio-fondo-negro.svg" alt="Logotipo de N3mesis Studio"><div class="about-ring"></div><span class="about-caption">INDEPENDENT<br>BY DESIGN</span></div>
       <div class="about-copy">
-        <div class="eyebrow">EL ESTUDIO</div>
-        <h2>La tecnología debe <span class="gradient-text">tener sentido.</span></h2>
-        <p>N3mesis Studio es un estudio independiente centrado en crear aplicaciones y herramientas digitales. Nos mueve la curiosidad, el aprendizaje continuo y la idea de que un buen producto empieza por entender a quien lo necesita.</p>
-        <p>Desde la primera idea hasta los últimos detalles, buscamos experiencias claras, útiles y cuidadas. Cada aplicación tiene su propia personalidad, pero todas comparten la misma atención por el producto.</p>
+        <div class="eyebrow" data-en="THE STUDIO">EL ESTUDIO</div>
+        <h2 data-en="Technology should <span class=&quot;gradient-text&quot;>make sense.</span>">La tecnología debe <span class="gradient-text">tener sentido.</span></h2>
+        <p data-en="N3mesis Studio is an independent studio focused on building digital apps and tools. We are driven by curiosity, continuous learning and the belief that a good product starts by understanding the people who need it.">N3mesis Studio es un estudio independiente centrado en crear aplicaciones y herramientas digitales. Nos mueve la curiosidad, el aprendizaje continuo y la idea de que un buen producto empieza por entender a quien lo necesita.</p>
+        <p data-en="From the first idea to the final details, we aim for clear, useful and thoughtful experiences. Every app has its own personality, but all share the same care for the product.">Desde la primera idea hasta los últimos detalles, buscamos experiencias claras, útiles y cuidadas. Cada aplicación tiene su propia personalidad, pero todas comparten la misma atención por el producto.</p>
         <div class="values">
-          <div><b>01</b><span>UTILIDAD<br><small>Resolver necesidades reales.</small></span></div>
-          <div><b>02</b><span>CLARIDAD<br><small>Experiencias fáciles de entender.</small></span></div>
-          <div><b>03</b><span>EVOLUCIÓN<br><small>Aprender y mejorar en cada versión.</small></span></div>
+          <div><b>01</b><span data-en="USEFULNESS<br><small>Solving real needs.</small>">UTILIDAD<br><small>Resolver necesidades reales.</small></span></div>
+          <div><b>02</b><span data-en="CLARITY<br><small>Experiences that are easy to understand.</small>">CLARIDAD<br><small>Experiencias fáciles de entender.</small></span></div>
+          <div><b>03</b><span data-en="EVOLUTION<br><small>Learning and improving with every release.</small>">EVOLUCIÓN<br><small>Aprender y mejorar en cada versión.</small></span></div>
         </div>
       </div>
     </div></section>
 
 <section class="contact section-wrap section" id="contacto">
-      <div class="contact-panel"><div class="contact-decoration">N<span>3</span></div><div class="eyebrow">CONTACTO</div><h2>Las buenas ideas<br>merecen <span class="gradient-text">hacerse realidad.</span></h2><p>¿Quieres conocer nuestros proyectos y seguir lo que hacemos? Encuentra N3mesis Studio en GitHub y YouTube.</p><div class="contact-socials"><a class="button button-primary" href="https://github.com/Ocelote9547" target="_blank" rel="noopener">Visitar GitHub <span>↗</span></a><a class="button button-youtube" href="https://www.youtube.com/@n3mesis988" target="_blank" rel="noopener">Ver canal de YouTube <span>↗</span></a></div></div>
+      <div class="contact-panel"><div class="contact-decoration">N<span>3</span></div><div class="eyebrow" data-en="CONTACT">CONTACTO</div><h2 data-en="Good ideas<br>deserve to <span class=&quot;gradient-text&quot;>become reality.</span>">Las buenas ideas<br>merecen <span class="gradient-text">hacerse realidad.</span></h2><p data-en="Want to explore our projects and follow our work? Find N3mesis Studio on GitHub and YouTube.">¿Quieres conocer nuestros proyectos y seguir lo que hacemos? Encuentra N3mesis Studio en GitHub y YouTube.</p><div class="contact-socials"><a class="button button-primary" href="https://github.com/Ocelote9547" target="_blank" rel="noopener" data-en="Visit GitHub <span>↗</span>">Visitar GitHub <span>↗</span></a><a class="button button-youtube" href="https://www.youtube.com/@n3mesis988" target="_blank" rel="noopener" data-en="Watch our YouTube channel <span>↗</span>">Ver canal de YouTube <span>↗</span></a></div></div>
     </section>
   </main>
 
-  <footer class="footer"><div class="section-wrap footer-inner"><a class="brand" href="#inicio"><span class="brand-mark"><img class="brand-logo-image" src="assets/svg/n3mesis-icono.svg" alt=""></span><span class="brand-name">N3MESIS<small>STUDIO</small></span></a><span class="footer-tagline">Ideas que se convierten en aplicaciones.</span><div class="footer-socials"><a href="https://www.youtube.com/@n3mesis988" target="_blank" rel="noopener" aria-label="Canal de YouTube de N3mesis Studio">YouTube ↗</a><a href="https://github.com/Ocelote9547" target="_blank" rel="noopener">GitHub ↗</a></div><span class="copyright">© <span id="year"></span> N3mesis Studio</span></div></footer>
+  <footer class="footer"><div class="section-wrap footer-inner"><a class="brand" href="#inicio"><span class="brand-mark"><img class="brand-logo-image" src="assets/svg/n3mesis-icono.svg" alt=""></span><span class="brand-name">N3MESIS<small>STUDIO</small></span></a><span class="footer-tagline" data-en="Ideas that become apps.">Ideas que se convierten en aplicaciones.</span><div class="footer-socials"><a href="https://www.youtube.com/@n3mesis988" target="_blank" rel="noopener" aria-label="Canal de YouTube de N3mesis Studio">YouTube ↗</a><a href="https://github.com/Ocelote9547" target="_blank" rel="noopener">GitHub ↗</a></div><span class="copyright">© <span id="year"></span> N3mesis Studio</span></div></footer>
 </body>
 </html>
