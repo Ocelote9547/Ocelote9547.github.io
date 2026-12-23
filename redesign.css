@@ -46,3 +46,31 @@ body{background-color:var(--redesign-bg);background-image:radial-gradient(ellips
 @media(max-width:600px){.site-header{width:calc(100% - 36px);min-height:72px}.nav{gap:12px;font-size:11px}.nav a:nth-child(2){display:none}.hero h1{font-size:clamp(44px,12vw,66px)}.hero-lead{font-size:14px}.hero-art{height:230px;min-height:230px}.hero-art .orbit-a{width:330px}.hero-art .orbit-b{width:270px}.hero-art .orbit-c{width:230px}.floating-chip{display:none}.project-grid{grid-template-columns:1fr}.project-visual{height:230px}.projects-intro{padding:72px 0 22px}.projects-intro h1{font-size:clamp(42px,12vw,60px)}.projects-grid-full{padding-bottom:65px}.projects-page .footer{display:grid;gap:8px}}
 @media(prefers-reduced-motion:no-preference){.project-card,.button,.nav a{transition-duration:.24s}.hero-art .orbit{animation:orbit-drift 32s linear infinite}.hero-art .orbit-b{animation-direction:reverse}@keyframes orbit-drift{to{transform:rotate(335deg)}}}
 @media(prefers-reduced-motion:reduce){.hero-art .orbit{animation:none!important}}
+
+/* App showcases: large, restrained product presentation */
+.product-header{width:min(1240px,calc(100% - 64px));min-height:78px;display:flex;align-items:center;gap:14px}
+.product-header .back-link{margin-left:auto}
+.product-header .language-toggle{flex:0 0 auto}
+.product-hero{padding-top:76px;padding-bottom:72px;gap:clamp(34px,6vw,88px);align-items:center}
+.product-hero-copy .lead{max-width:660px;font-size:clamp(15px,1.35vw,18px);line-height:1.9}
+.product-title-row{gap:20px}
+.hero-showcase{border:1px solid var(--redesign-line);border-radius:24px;background:radial-gradient(ellipse at 50% 35%,color-mix(in srgb,var(--accent,#5795c8) 18%,transparent),transparent 68%),linear-gradient(145deg,#111a27,#090e16);box-shadow:0 28px 80px #0006;overflow:hidden}
+.screens-section{padding:clamp(58px,8vw,104px) 0;background:linear-gradient(180deg,#ffffff05,#ffffff02);border-block:1px solid var(--redesign-line)}
+.screens-section h2,.product-section h2{font-size:clamp(32px,4.2vw,52px);letter-spacing:-.055em}
+.screenshot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:38px}
+.screenshot-card{margin:0;padding:12px;border:1px solid var(--redesign-line);border-radius:18px;background:linear-gradient(145deg,#111a26,#0a1018);box-shadow:0 16px 46px #0004;transition:transform .25s,border-color .25s,box-shadow .25s}
+.screenshot-card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--accent,#5795c8) 48%,transparent);box-shadow:0 24px 60px #0006}
+.screenshot-card img{display:block;width:100%;max-height:680px;object-fit:contain;background:#070a10;border-radius:10px}
+.screenshot-card figcaption{padding:13px 6px 3px;color:#c7d2df;font-size:10px;font-weight:700;letter-spacing:1.5px}
+.screenshot-placeholder{min-height:250px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;border:1px dashed color-mix(in srgb,var(--accent,#5795c8) 34%,transparent);border-radius:10px;background:color-mix(in srgb,var(--accent,#5795c8) 5%,#080d15);color:#e2e9f1}
+.screenshot-placeholder span{font:500 38px var(--display);color:var(--accent,#8bb9df);opacity:.8}
+.screenshot-placeholder b{font-size:11px;letter-spacing:1.5px}
+.screenshot-placeholder small{color:#8e9bab;font-size:10px}
+.product-section{padding-top:clamp(58px,7vw,92px);padding-bottom:clamp(58px,7vw,92px)}
+.feature-grid{gap:15px}
+.feature-grid article{padding:24px}
+.download-panel{border:1px solid color-mix(in srgb,var(--accent,#5795c8) 22%,transparent);background:radial-gradient(ellipse at 90% 15%,color-mix(in srgb,var(--accent,#5795c8) 12%,transparent),transparent 48%),linear-gradient(145deg,#111a27,#0a1018)}
+.feedback-panel{border:1px solid var(--redesign-line);background:linear-gradient(140deg,#111a27,#0a1018)}
+.product-footer{padding-block:26px}
+@media(max-width:760px){.product-header{width:calc(100% - 36px);min-height:70px}.product-hero{padding-top:48px;padding-bottom:48px}.screenshot-grid{grid-template-columns:1fr;gap:16px}.screenshot-card{padding:9px}.screenshot-placeholder{min-height:210px}}
+@media(max-width:480px){.product-header .back-link{font-size:10px;padding:7px}.product-header .language-toggle{padding:7px 9px}.product-title-row{gap:12px}.product-hero-copy .lead{font-size:14px}}
