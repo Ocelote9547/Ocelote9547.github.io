@@ -30,7 +30,6 @@
     <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <nav class="nav" id="main-nav">
       <a href="#proyectos">Aplicaciones</a>
-      <a href="#novedades">Novedades</a>
       <a href="#estudio">El estudio</a>
       <a href="#proceso">Proceso</a>
       <a href="#contacto" class="nav-cta">Contacto <span>↗</span></a>
@@ -60,21 +59,15 @@
       <a class="scroll-cue" href="#proyectos"><span></span> DESCUBRE LOS PROYECTOS</a>
     </section>
 
-    <section class="studio-snapshot section-wrap" aria-label="Estado del estudio">
-      <div class="snapshot-item"><span class="snapshot-indicator is-live"></span><div><b>Launcher</b><small>Disponible para Windows</small></div></div>
-      <div class="snapshot-item"><span class="snapshot-indicator is-review"></span><div><b>Party</b><small>Publicada · En revisión</small></div></div>
-      <div class="snapshot-item"><span class="snapshot-indicator is-progress"></span><div><b>Nexo</b><small>Fase final de desarrollo</small></div></div>
-    </section>
-
-    <section class="projects section-wrap section" id="proyectos">
+<section class="projects section-wrap section" id="proyectos">
       <div class="section-heading">
-        <div><div class="eyebrow">01 / NUESTRO TRABAJO</div><h2>Aplicaciones con <span class="gradient-text">identidad propia.</span></h2></div>
+        <div><div class="eyebrow">PROYECTOS</div><h2>Aplicaciones con <span class="gradient-text">identidad propia.</span></h2></div>
         <p>Cada proyecto tiene su propósito, su estilo y una experiencia diseñada para lo que necesita resolver.</p>
       </div>
 
       <div class="project-grid">
         <a class="project-card project-nexo" href="nexo/" aria-label="Abrir ficha de nexo">
-          <div class="project-visual visual-nexo" role="img" aria-label="Ilustración de la identidad azul de Nexo">
+          <div class="project-visual visual-nexo"><img class="project-preview" src="assets/screenshots/nexo/nexo-contacts.png" alt="Interfaz de contactos de Nexo" loading="lazy">
             <div class="nexo-glow"></div><div class="app-logo-plaque nexo-logo-plaque"><img class="project-logo" src="assets/icon_nexo.png" alt="Logotipo de Nexo"></div>
             <span class="visual-label">TU AGENDA, BAJO TU CONTROL</span>
             <span class="nexo-orbit"></span><span class="visual-sticker nexo-sticker">STAY ORGANIZED</span>
@@ -89,7 +82,7 @@
         <span class="card-explore">Explorar proyecto <span aria-hidden="true">↗</span></span></a>
 
         <a class="project-card project-party" href="party/" aria-label="Abrir ficha de party">
-          <div class="project-visual visual-party" role="img" aria-label="Ilustración de la identidad naranja de Party">
+          <div class="project-visual visual-party"><img class="project-preview" src="assets/screenshots/party/party-home.png" alt="Pantalla de inicio de Party" loading="lazy">
             <div class="party-halo"></div><div class="app-logo-plaque party-logo-plaque"><img class="project-logo" src="assets/icon_party.png" alt="Logotipo de Party"></div>
             <span class="visual-label">JUEGOS · PLANES · MOMENTOS</span>
             <span class="visual-sticker">LET'S PLAY</span>
@@ -118,7 +111,7 @@
         <span class="card-explore">Explorar proyecto <span aria-hidden="true">↗</span></span></a>
 
         <a class="project-card project-launcher" href="launcher/" aria-label="Abrir ficha de launcher">
-          <div class="project-visual visual-launcher" role="img" aria-label="Identidad visual de N3mesis Launcher">
+          <div class="project-visual visual-launcher"><img class="project-preview" src="assets/screenshots/launcher/launcher-home.png" alt="Interfaz principal de N3mesis Launcher" loading="lazy">
             <div class="launcher-circuit launcher-circuit-one"></div><div class="launcher-circuit launcher-circuit-two"></div><div class="launcher-crosshair" aria-hidden="true"></div>
             <div class="app-logo-plaque launcher-logo-plaque"><img class="project-logo" src="assets/icon_launcher.png" alt="Logotipo de N3mesis Launcher"></div>
             <span class="visual-label">MINECRAFT JAVA · WINDOWS</span><span class="visual-sticker launcher-sticker">READY TO LAUNCH</span>
@@ -164,43 +157,10 @@
       <p class="section-footnote">Cada tarjeta abre la ficha completa de su proyecto. Los estados indican si está disponible, en desarrollo o todavía en fase conceptual.</p>
     </section>
 
-    <section class="news section-wrap section" id="novedades">
-      <div class="section-heading">
-        <div><div class="eyebrow">02 / ACTUALIDAD DEL ESTUDIO</div><h2>Lo último de <span class="gradient-text">N3mesis.</span></h2></div>
-        <p>Seguimiento transparente del desarrollo, las versiones publicadas y los próximos lanzamientos.</p>
-      </div>
-      <div class="news-grid">
-        <article class="news-card news-featured">
-          <div class="news-card-top"><span class="news-tag">ESTUDIO</span><time datetime="2026-11-12">12 NOV 2026</time></div>
-          <h3>¡La web de N3mesis Studio ya está aquí!</h3>
-          <p>Un punto de encuentro para conocer nuestras aplicaciones, consultar sus fichas, revisar las preguntas frecuentes y acceder a las descargas que ya están disponibles.</p>
-          <a class="news-link" href="#proyectos">Explorar aplicaciones <span>↗</span></a>
-        </article>
-        <article class="news-card">
-          <div class="news-card-top"><span class="news-tag">LANZAMIENTO</span><span class="news-status">DISPONIBLE</span></div>
-          <h3>N3mesis Launcher 2.2.0</h3>
-          <p>La versión 2.2.0 ya está publicada para Windows. Consulta su ficha para ver detalles y acceder al lanzamiento oficial.</p>
-          <a class="news-link" href="launcher/">Ver Launcher <span>↗</span></a>
-        </article>
-        <article class="news-card">
-          <div class="news-card-top"><span class="news-tag">EN DESARROLLO</span><span class="news-status">EN PROGRESO</span></div>
-          <h3>Nexo entra en su recta final</h3>
-          <p>Estamos terminando las funciones pendientes. Después llegará una ronda de pruebas antes de preparar su primera publicación.</p>
-          <a class="news-link" href="nexo/">Conocer Nexo <span>↗</span></a>
-        </article>
-        <article class="news-card">
-          <div class="news-card-top"><span class="news-tag">ACTUALIZACIÓN</span><span class="news-status">EN REVISIÓN</span></div>
-          <h3>Party continúa en revisión</h3>
-          <p>La versión 1.8.3.1 está publicada para Android. Estamos revisando el creador de planes y preparando su estabilización.</p>
-          <a class="news-link" href="party/">Ver Party <span>↗</span></a>
-        </article>
-      </div>
-    </section>
-
-    <section class="about section" id="estudio"><div class="section-wrap about-layout">
+<section class="about section" id="estudio"><div class="section-wrap about-layout">
       <div class="about-mark"><img class="about-logo" src="assets/svg/n3mesis-studio-fondo-negro.svg" alt="Logotipo de N3mesis Studio"><div class="about-ring"></div><span class="about-caption">INDEPENDENT<br>BY DESIGN</span></div>
       <div class="about-copy">
-        <div class="eyebrow">03 / EL ESTUDIO</div>
+        <div class="eyebrow">EL ESTUDIO</div>
         <h2>La tecnología debe <span class="gradient-text">tener sentido.</span></h2>
         <p>N3mesis Studio es un estudio independiente centrado en crear aplicaciones y herramientas digitales. Nos mueve la curiosidad, el aprendizaje continuo y la idea de que un buen producto empieza por entender a quien lo necesita.</p>
         <p>Desde la primera idea hasta los últimos detalles, buscamos experiencias claras, útiles y cuidadas. Cada aplicación tiene su propia personalidad, pero todas comparten la misma atención por el producto.</p>
@@ -213,7 +173,7 @@
     </div></section>
 
     <section class="process section-wrap section" id="proceso">
-      <div class="section-heading"><div><div class="eyebrow">04 / CÓMO TRABAJAMOS</div><h2>De la idea al <span class="gradient-text">detalle final.</span></h2></div><p>Un proceso sencillo, con intención en cada paso.</p></div>
+      <div class="section-heading"><div><div class="eyebrow">CÓMO TRABAJAMOS</div><h2>De la idea al <span class="gradient-text">detalle final.</span></h2></div><p>Un proceso sencillo, con intención en cada paso.</p></div>
       <div class="steps">
         <article><span class="step-number">01</span><div class="step-icon">⌕</div><h3>Explorar</h3><p>Entender la necesidad, definir el objetivo y encontrar el enfoque adecuado.</p></article>
         <article><span class="step-number">02</span><div class="step-icon">◇</div><h3>Diseñar</h3><p>Dar forma a una experiencia visual clara, coherente y fácil de utilizar.</p></article>
@@ -223,7 +183,7 @@
     </section>
 
     <section class="contact section-wrap section" id="contacto">
-      <div class="contact-panel"><div class="contact-decoration">N<span>3</span></div><div class="eyebrow">05 / CONTACTO</div><h2>Las buenas ideas<br>merecen <span class="gradient-text">hacerse realidad.</span></h2><p>¿Quieres conocer nuestros proyectos y seguir lo que hacemos? Encuentra N3mesis Studio en GitHub y YouTube.</p><div class="contact-socials"><a class="button button-primary" href="https://github.com/Ocelote9547" target="_blank" rel="noopener">Visitar GitHub <span>↗</span></a><a class="button button-youtube" href="https://www.youtube.com/@n3mesis988" target="_blank" rel="noopener">Ver canal de YouTube <span>↗</span></a></div></div>
+      <div class="contact-panel"><div class="contact-decoration">N<span>3</span></div><div class="eyebrow">CONTACTO</div><h2>Las buenas ideas<br>merecen <span class="gradient-text">hacerse realidad.</span></h2><p>¿Quieres conocer nuestros proyectos y seguir lo que hacemos? Encuentra N3mesis Studio en GitHub y YouTube.</p><div class="contact-socials"><a class="button button-primary" href="https://github.com/Ocelote9547" target="_blank" rel="noopener">Visitar GitHub <span>↗</span></a><a class="button button-youtube" href="https://www.youtube.com/@n3mesis988" target="_blank" rel="noopener">Ver canal de YouTube <span>↗</span></a></div></div>
     </section>
   </main>
 
