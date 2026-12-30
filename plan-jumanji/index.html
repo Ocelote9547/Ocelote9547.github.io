@@ -17,6 +17,40 @@
 .section{margin:66px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:22px}.kicker{color:var(--lime);font-size:11px;letter-spacing:.2em;font-weight:800}.section h2{font:700 clamp(27px,4vw,40px)/1.1 'Space Grotesk';letter-spacing:-.04em;margin:8px 0 0}.section-head p{max-width:420px;color:var(--muted);margin:0;font-size:14px}
 .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:15px}.card{grid-column:span 4;padding:22px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,rgba(34,41,26,.94),rgba(22,27,19,.96));box-shadow:0 14px 40px rgba(0,0,0,.16)}.card.wide{grid-column:span 8}.card h3{margin:10px 0 5px;font:600 20px 'Space Grotesk'}.card p{margin:0;color:var(--muted);font-size:14px}.icon{width:42px;height:42px;display:grid;place-items:center;border:1px solid rgba(200,227,106,.22);border-radius:14px;background:rgba(200,227,106,.09);color:var(--lime);font-size:20px}.time{font:700 29px 'Space Grotesk';color:var(--lime);margin:8px 0}.tag{display:inline-flex;padding:5px 9px;border-radius:7px;background:rgba(231,164,77,.12);color:#efbd78;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.list{display:grid;gap:10px;margin-top:16px}.person{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.035);font-size:14px}.person span:last-child{color:var(--muted);text-align:right}.carhead{display:flex;align-items:center;gap:12px}.carhead .icon{flex:none}.notice{margin-top:13px;padding:12px 14px;border-left:3px solid var(--orange);border-radius:0 10px 10px 0;background:rgba(231,164,77,.08);color:#e5d7bd;font-size:13px}.checklist{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.check{padding:18px;border:1px solid var(--line);border-radius:17px;background:rgba(255,255,255,.025)}.check b{display:block;margin-bottom:4px}.check span{color:var(--muted);font-size:13px}.footer{margin-top:76px;padding:28px 0 36px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:12px}.footer a{text-decoration:none}.footer a:hover{color:var(--lime)}.smallcaps{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
 @media(max-width:760px){.wrap{width:min(100% - 28px,620px)}.topbar{padding:16px 0}.hero{padding:34px 24px;border-radius:23px}.hero-art{right:4%;bottom:8%;font-size:80px}.hero-lead{font-size:15px;max-width:90%}.section{margin:48px 0}.section-head{display:block}.section-head p{margin-top:10px}.card,.card.wide{grid-column:span 12}.checklist{grid-template-columns:1fr}.footer{display:block}.footer span{display:block;margin-top:8px}}
+
+/* Refinamiento visual */
+:root{--lime:#d2ed78;--orange:#f0ad55;--line:rgba(225,235,190,.17)}
+body{background:radial-gradient(ellipse at 75% -8%,rgba(160,184,70,.22),transparent 38%),radial-gradient(ellipse at 4% 32%,rgba(185,111,42,.14),transparent 30%),linear-gradient(180deg,#0d110b,#12170e 48%,#0d110b)}
+.topbar{position:relative;z-index:5}
+.brand img{filter:drop-shadow(0 0 12px rgba(210,237,120,.2))}
+.back{padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.035);transition:.2s}
+.back:hover{background:rgba(210,237,120,.1);transform:translateY(-2px)}
+.hero{min-height:390px;background:linear-gradient(110deg,rgba(33,47,24,.97),rgba(17,25,16,.91) 62%,rgba(43,32,18,.86)),radial-gradient(circle at 82% 55%,rgba(210,237,120,.2),transparent 30%);border-color:rgba(210,237,120,.24)}
+.hero:before{border-color:rgba(210,237,120,.22);box-shadow:0 0 0 36px rgba(210,237,120,.035),0 0 0 78px rgba(210,237,120,.025)}
+.hero-art{opacity:.18;text-shadow:0 0 40px rgba(210,237,120,.3)}
+.pill{backdrop-filter:blur(12px);transition:transform .2s,border-color .2s}
+.pill:hover{transform:translateY(-2px);border-color:rgba(210,237,120,.42)}
+.section{scroll-margin-top:24px}
+.section-head{padding-bottom:15px;border-bottom:1px solid rgba(225,235,190,.09)}
+.card{position:relative;overflow:hidden;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.card:before{content:"";position:absolute;inset:0 auto auto 0;width:100%;height:2px;background:linear-gradient(90deg,rgba(210,237,120,.65),transparent 75%);opacity:.55}
+.card:hover{transform:translateY(-4px);border-color:rgba(210,237,120,.3);box-shadow:0 20px 50px rgba(0,0,0,.26)}
+.icon{box-shadow:inset 0 1px rgba(255,255,255,.08),0 8px 20px rgba(0,0,0,.12)}
+.time{text-shadow:0 0 24px rgba(210,237,120,.12)}
+.person{border:1px solid rgba(255,255,255,.035)}
+.person span:last-child{font-size:12px}
+.notice{border:1px solid rgba(240,173,85,.13);border-left:3px solid var(--orange)}
+.transport-slot{padding:17px;margin-top:14px;border:1px dashed rgba(210,237,120,.3);border-radius:15px;background:rgba(210,237,120,.045)}
+.transport-slot strong{display:block;color:var(--lime);font:600 14px 'Space Grotesk';margin-bottom:5px}
+.transport-slot span{color:var(--muted);font-size:13px}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0 0}
+.timeline-item{padding:16px;border:1px solid var(--line);border-radius:16px;background:rgba(8,12,7,.35)}
+.timeline-item b{display:block;color:var(--lime);font:700 22px 'Space Grotesk'}
+.timeline-item span{font-size:12px;color:var(--muted)}
+.footer{align-items:center}
+@media(max-width:760px){.hero{min-height:0}.timeline{grid-template-columns:1fr}.card:hover{transform:none}.back{font-size:11px;padding:8px 10px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
 </style>
 </head>
 <body>
@@ -28,7 +62,7 @@
 <h1>PLAN <span>JUMANJI</span> 🍿</h1>
 <p class="hero-lead">Una tarde-noche de cine, aventura y cena. Quedada en el lugar de siempre, cine en Lucena y cena después de la película.</p>
 <div class="hero-meta"><span class="pill"><b>18:30</b> · Quedada</span><span class="pill"><b>Lugar de siempre</b> · Punto de encuentro</span><span class="pill"><b>20:00</b> · Sesión de cine</span><span class="pill"><b>4,20 €</b> · Entrada</span></div>
-<div class="hero-art" aria-hidden="true">✦</div>
+<div class="timeline" aria-label="Horario del plan"><div class="timeline-item"><b>18:30</b><span>Quedada</span></div><div class="timeline-item"><b>19:00</b><span>Llegada al cine · Lucena</span></div><div class="timeline-item"><b>20:00</b><span>Comienza la película</span></div></div><div class="hero-art" aria-hidden="true">✦</div>
 </section>
 <section class="section">
 <div class="section-head"><div><div class="kicker">01 · PUNTO DE ENCUENTRO</div><h2>Primero, nos vemos.</h2></div><p>La puntualidad importa para poder salir con tiempo y llegar al cine sin prisas.</p></div>
@@ -38,10 +72,10 @@
 </div>
 </section>
 <section class="section">
-<div class="section-head"><div><div class="kicker">02 · TRANSPORTE DE IDA</div><h2>Dos coches, mismo destino.</h2></div><p>La organización de los vehículos y las recogidas se comunicará directamente en el grupo privado.</p></div>
+<div class="section-head"><div><div class="kicker">02 · TRANSPORTE DE IDA</div><h2>Dos coches, mismo destino.</h2></div><p>La ida y la vuelta mantienen los mismos grupos. La distribución definitiva se completa en el chat privado cuando Ana confirme.</p></div>
 <div class="grid">
-<article class="card"><div class="carhead"><div class="icon">🚗</div><div><span class="tag">Coche 1</span><h3>Vehículo 1</h3></div></div><div class="list"><div class="person"><span>Pasajeros</span><span>Distribución por privado</span></div></div></article>
-<article class="card"><div class="carhead"><div class="icon">🚙</div><div><span class="tag">Coche 2</span><h3>Vehículo 2</h3></div></div><div class="list"><div class="person"><span>Pasajeros</span><span>Distribución por privado</span></div></div></article>
+<article class="card"><div class="carhead"><div class="icon">🚗</div><div><span class="tag">Coche 1</span><h3>Distribución por completar</h3></div></div><div class="transport-slot"><strong>Conductor/a</strong><span>[Añadir en el grupo privado]</span></div><div class="transport-slot"><strong>Pasajeros</strong><span>[Añadir en el grupo privado]</span></div></article>
+<article class="card"><div class="carhead"><div class="icon">🚙</div><div><span class="tag">Coche 2</span><h3>Distribución por completar</h3></div></div><div class="transport-slot"><strong>Conductor/a</strong><span>[Añadir en el grupo privado]</span></div><div class="transport-slot"><strong>Pasajeros</strong><span>[Añadir en el grupo privado]</span></div></article>
 <article class="card"><div class="icon">↗</div><h3>Destino</h3><div class="time">Lucena</div><p>La salida y las recogidas se coordinarán entre los conductores y el grupo.</p></article>
 </div>
 </section>
@@ -62,8 +96,8 @@
 <section class="section">
 <div class="section-head"><div><div class="kicker">05 · REGRESO</div><h2>Volvemos en los mismos grupos.</h2></div><p>La vuelta todavía está pendiente de cerrar con los conductores.</p></div>
 <div class="grid">
-<article class="card"><div class="icon">🚗</div><h3>Regreso en coche</h3><p>Los vehículos y los pasajeros de vuelta se coordinarán directamente entre el grupo y los conductores.</p></article>
-<article class="card"><div class="icon">📍</div><h3>Organización privada</h3><p>Los detalles concretos de recogidas y destinos se hablarán por el chat del grupo.</p></article>
+<article class="card"><div class="icon">🚗</div><h3>Vuelta · Coche 1</h3><div class="transport-slot"><strong>Conductor/a y pasajeros</strong><span>[Misma distribución que la ida · confirmar en el grupo]</span></div></article>
+<article class="card"><div class="icon">🚙</div><h3>Vuelta · Coche 2</h3><div class="transport-slot"><strong>Conductor/a y pasajeros</strong><span>[Misma distribución que la ida · confirmar en el grupo]</span></div></article>
 <article class="card"><div class="icon">⌂</div><h3>Destino final</h3><p>El destino final se comunicará en privado al terminar el plan.</p></article>
 </div>
 </section>
